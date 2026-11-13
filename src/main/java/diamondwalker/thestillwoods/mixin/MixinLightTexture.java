@@ -21,17 +21,9 @@ public class MixinLightTexture {
         if (level.dimension().equals(StillwoodsDimensions.STILLWOODS_LEVEL_KEY)) {
             return skyDarken;
         }
+
         return og;
     }
-
-    /*@ModifyVariable(method = "updateLightTexture", at = @At("STORE"), ordinal = 2)
-    private float darkenSkylight(float og, @Local(ordinal = 1) float skyDarken, @Local ClientLevel level) {
-        if (level.dimension().equals(StillwoodsDimensions.STILLWOODS_LEVEL_KEY)) {
-            System.out.println(skyDarken);
-            return skyDarken;
-        }
-        return og;
-    }*/
 
     @WrapOperation(method = "updateLightTexture", at = @At(value = "INVOKE", target = "Lorg/joml/Vector3f;lerp(Lorg/joml/Vector3fc;F)Lorg/joml/Vector3f;", ordinal = 0))
     private Vector3f modifySkylightColor(Vector3f instance, Vector3fc other, float t, Operation<Vector3f> original, @Local ClientLevel level) {

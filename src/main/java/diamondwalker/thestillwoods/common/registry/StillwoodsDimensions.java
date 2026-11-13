@@ -27,6 +27,7 @@ public class StillwoodsDimensions {
             ResourceLocation.fromNamespaceAndPath(TheStillwoods.MODID, "stillwoods"));
     public static final ResourceKey<DimensionType> STILLWOODS_TYPE = ResourceKey.create(Registries.DIMENSION_TYPE,
             ResourceLocation.fromNamespaceAndPath(TheStillwoods.MODID, "stillwoods_type"));
+    public static final ResourceLocation STILLWOODS_DIMENSION_EFFECTS = ResourceLocation.fromNamespaceAndPath(TheStillwoods.MODID, "stillwoods");
 
 
     public static void bootstrapType(BootstrapContext<DimensionType> context) {
@@ -44,7 +45,7 @@ public class StillwoodsDimensions {
                         256, // height
                         256, // logicalHeight
                         BlockTags.INFINIBURN_OVERWORLD, // infiniburn
-                        /*StillwoodsDimensionEffects.STILLWOODS_EFFECTS*/BuiltinDimensionTypes.OVERWORLD_EFFECTS, // effectsLocation
+                        STILLWOODS_DIMENSION_EFFECTS, // effectsLocation
                         0.0f, // ambientLight
                         new DimensionType.MonsterSettings(false, false, ConstantInt.of(0), 0)
                 )
