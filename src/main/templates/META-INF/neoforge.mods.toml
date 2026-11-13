@@ -36,6 +36,8 @@ A horror mod that adds a dark and twisted new dimension known as The Stillwoods.
 Within The Stillwoods, you will encounter visual effects, creepy ambiance, and multiple entities to make your experience as unsettling as possible. Those brave enough to face the horrors that lie within will be rewarded with new ores and gear.
 '''
 
+logoFile="logo.png"
+
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
 [[mixins]]
 config="${mod_id}.mixins.json"

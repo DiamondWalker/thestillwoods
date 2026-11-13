@@ -1,0 +1,11 @@
+{
+  "type": "thestillwoods:stillwoods_type",
+  "generator": {
+    "type": "minecraft:noise",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "thestillwoods:stygian_woodlands"
+    },
+    "settings": "minecraft:overworld"
+  }
+}
