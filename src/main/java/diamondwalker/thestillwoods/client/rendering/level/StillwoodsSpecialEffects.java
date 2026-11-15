@@ -88,39 +88,19 @@ public class StillwoodsSpecialEffects extends DimensionSpecialEffects {
                 posestack.mulPose(Axis.XP.rotationDegrees(level.getTimeOfDay(partialTick) * 360.0F));
                 posestack.mulPose(Axis.YP.rotationDegrees(-90.0F));
                 Matrix4f matrix4f1 = posestack.last().pose();
-                float f12 = 30.0F;
                 RenderSystem.setShader(GameRenderer::getPositionTexShader);
-                /*RenderSystem.setShaderTexture(0, SUN_LOCATION);
-                BufferBuilder bufferbuilder1 = tesselator.begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.POSITION_TEX);
-                bufferbuilder1.addVertex(matrix4f1, -f12, 100.0F, -f12).setUv(0.0F, 0.0F);
-                bufferbuilder1.addVertex(matrix4f1, f12, 100.0F, -f12).setUv(1.0F, 0.0F);
-                bufferbuilder1.addVertex(matrix4f1, f12, 100.0F, f12).setUv(1.0F, 1.0F);
-                bufferbuilder1.addVertex(matrix4f1, -f12, 100.0F, f12).setUv(0.0F, 1.0F);
-                BufferUploader.drawWithShader(bufferbuilder1.buildOrThrow());*/
-                f12 = 20.0F;
+                float f12 = 20.0F;
                 RenderSystem.setShaderTexture(0, MOON_LOCATION);
-                int k = 0;//level.getMoonPhase();
-                int l = k % 4;
-                int i1 = k / 4 % 2;
-                float f13 = (float)(l + 0) / 4.0F;
-                float f14 = (float)(i1 + 0) / 2.0F;
-                float f15 = (float)(l + 1) / 4.0F;
-                float f16 = (float)(i1 + 1) / 2.0F;
+                float f13 = 0.0f;
+                float f14 = 0.0f;
+                float f15 = 0.25f;
+                float f16 = 0.5f;
                 BufferBuilder bufferbuilder1 = tesselator.begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.POSITION_TEX);
                 bufferbuilder1.addVertex(matrix4f1, -f12, 100.0F, -f12).setUv(f15, f16);
                 bufferbuilder1.addVertex(matrix4f1, f12, 100.0F, -f12).setUv(f13, f16);
                 bufferbuilder1.addVertex(matrix4f1, f12, 100.0F, f12).setUv(f13, f14);
                 bufferbuilder1.addVertex(matrix4f1, -f12, 100.0F, f12).setUv(f15, f14);
                 BufferUploader.drawWithShader(bufferbuilder1.buildOrThrow());
-                /*float f10 = level.getStarBrightness(partialTick) * f11;
-                if (f10 > 0.0F) {
-                    RenderSystem.setShaderColor(f10, f10, f10, f10);
-                    FogRenderer.setupNoFog();
-                    this.starBuffer.bind();
-                    this.starBuffer.drawWithShader(posestack.last().pose(), projectionMatrix, GameRenderer.getPositionShader());
-                    VertexBuffer.unbind();
-                    skyFogSetup.run();
-                }*/
 
                 RenderSystem.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
                 RenderSystem.disableBlend();
