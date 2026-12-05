@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "thestillwoods:block/stillwoods_stone"
+      },
+      {
+        "model": "thestillwoods:block/stillwoods_stone_mirrored"
+      },
+      {
+        "model": "thestillwoods:block/stillwoods_stone",
+        "y": 180
+      },
+      {
+        "model": "thestillwoods:block/stillwoods_stone_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

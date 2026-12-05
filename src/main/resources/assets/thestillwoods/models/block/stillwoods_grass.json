@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "thestillwoods:block/stillwoods_dirt",
+    "side": "thestillwoods:block/stillwoods_grass_side",
+    "top": "thestillwoods:block/stillwoods_grass_top"
+  }
+}

@@ -1,5 +1,7 @@
 package diamondwalker.thestillwoods;
 
+import diamondwalker.thestillwoods.common.registry.StillwoodsBlocks;
+import diamondwalker.thestillwoods.common.registry.StillwoodsItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -19,5 +21,7 @@ public class TheStillwoods {
     // The constructor for the mod class is the first code that is run when your mod is loaded.
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
     public TheStillwoods(IEventBus modEventBus, ModContainer modContainer) {
+        StillwoodsBlocks.register(modEventBus);
+        StillwoodsItems.register(modEventBus);
     }
 }
